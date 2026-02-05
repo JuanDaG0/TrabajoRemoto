@@ -3,7 +3,6 @@ Calculadora de Salud - Equipo
 """
 
 def calcular_imc(peso, altura):
-<<<<<<< HEAD
     imc = peso / (altura * altura)
     return imc
 
@@ -27,13 +26,11 @@ else:
     print("Clasificación: Obesidad")
 
 def calcular_grasa_corporal(imc, edad): 
-=======
     """Calcula el Índice de Masa Corporal"""
     return peso / (altura ** 2)
 
 
 def calcular_grasa_corporal(imc, edad, genero):
->>>>>>> KevinPinzon
     """Calcula el porcentaje de grasa corporal"""
     if genero == "masculino":
         valor_genero = 10.8
@@ -46,17 +43,11 @@ def calcular_grasa_corporal(imc, edad, genero):
 
 def calcular_tmb(peso, altura, edad, sexo):
     """Calcula la tasa metabólica basal"""
-<<<<<<< HEAD
-    pass
-=======
-
-    altura_cm = altura*100
+    altura_cm = altura * 100
 
     tmb = (10 * peso) + (6.25 * altura_cm) - (5 * edad) + sexo
 
     return float(tmb)
-    
->>>>>>> Diego
 
 
 def calcular_calorias_adelgazar(tmb, actividad):
