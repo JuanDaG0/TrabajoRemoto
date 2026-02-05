@@ -14,6 +14,12 @@ def calcular_grasa_corporal(imc, edad):
 
 def calcular_tmb(peso, altura, edad, sexo):
     """Calcula la tasa metabólica basal"""
+
+    altura_cm = altura*100
+
+    tmb = (10 * peso) + (6.25 * altura_cm) - (5 * edad) + sexo
+
+    return float(tmb)
     
 
 
