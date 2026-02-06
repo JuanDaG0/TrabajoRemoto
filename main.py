@@ -49,6 +49,11 @@ def calcular_tmb(peso, altura, edad, sexo):
 
     return float(tmb)
 
+def calcular_tmb_segun_actvadad_fisica (sexo, peso, edad, altura, fator_activadad):
+    """Calcula la tasa metabólica basal según el nivel de actividad física"""
+    tmb = calcular_tmb(peso, altura, edad, sexo)
+    calorias_diarias = tmb * fator_activadad
+    return calorias_diarias
 
 def calcular_calorias_adelgazar(tmb, actividad):
     """Calcula calorías diarias para adelgazar"""
